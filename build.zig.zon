@@ -1,0 +1,13 @@
+.{
+    .name = .zig_portable_elf,
+    .version = "0.0.1",
+    .fingerprint = 0x123acf3baaa39b33,
+
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+        //"LICENSE",
+        //"README.md",
+    },
+}
